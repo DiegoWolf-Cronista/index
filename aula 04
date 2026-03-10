@@ -1,0 +1,83 @@
+<!DOCTYPE html> <!--versão do html-->
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Aula 04</title>
+
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>UNIFEBE</h1>
+
+        <nav>
+            <ul>
+
+                <li>
+                    <a href="index.html">Início</a>
+                </li>
+
+                <li>
+                    <a target="_blank" href="https://www.unifebe.edu.br/site/">UNIFEBE</a>
+                </li>
+
+                <li>
+                    <a href="mailto:jnau@unifebe.edu.br">Email</a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Destaques</h2>
+            <div>
+                <img width="" height="" src="assets/images/download.jfif" alt="Logo da Faculdade UNIFEBE">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUQ8DkkqNh-eAqN1APJ1e1aA7ewXvACL0QQ&s"
+                    alt="energia">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUQ8DkkqNh-eAqN1APJ1e1aA7ewXvACL0QQ&s"
+                    alt="energia">
+            </div>
+        </section>
+
+        <section>
+            <h2>Notícias</h2>
+
+            <article>
+                <h3>Primeira Aula de HTML</h3>
+                <p> <b>Lorem ipsum dolor</b>, sit amet consectetur adipisicing elit. Nam qui at distinctio, doloremque
+                    repellendus pariatur perspiciatis necessitatibus nemo nihil esse eligendi, placeat quia iusto
+                    inventore voluptate labore assumenda, cupiditate soluta.</p>
+                <b></b> <!--negrito-->
+                <u></u> <!--italico-->
+                <i></i> <!--sublinhado-->
+                <strong></strong> <!--palavra forte (aviso) etc (semanticamente) mais causa um negrito visualmente -->
+                <em></em>
+                <!--semanticamente enfase em algo, inicialmente causa um italico, porém pode-se alterar e tratar, diferentemente de <u>-->
+            </article>
+
+            <article></article>
+            <article></article>
+
+        </section>
+
+    </main> <!--apenas um main por página-->
+
+    <footer>
+        <p>Desenvolvido por Diego Wolf</p>
+    </footer>
+
+    <!--ctrl e ponto e virgula comenta algo e descomenta o que está selecionado-->
+    <!--identação alt shift f-->
+</body>
+
+</html>
